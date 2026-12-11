@@ -1,4 +1,7 @@
-
+#shivam kumar modi
+#ERP NO._RU-26-02762
+#EMAIL ID_Shivam.modi@rungta.org
+#PS NO_31
 import random
 
 def get_winner(player, computer):
