@@ -11,7 +11,7 @@ In each round the player types `rock`, `paper` or `scissors` and the computer re
 | Field | Details |
 |---|---|
 | Project Title | Rock Paper Scissors Game |
-| Student Name | Umar Modi |
+| Student Name | Shivam Kumar Modi |
 | ERP ID | RU-26-02762 |
 | Email | Shivam.modi@rungta.org |
 | PS No. | 31 |
